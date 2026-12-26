@@ -1,0 +1,8 @@
+/index.html
+*.private.sql
+.vercel
+.DS_Store
+.env*
+supabase/.temp
+
+**/supabase/.temp/

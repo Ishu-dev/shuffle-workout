@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:BC;src:url(../app/lib/bc700.woff2)}@font-face{font-family:B;src:url(../app/lib/b600.woff2)}body{margin:0;font-family:BC}</style><canvas id=c width=960 height=600></canvas><script type=module>
+// Draws one frame of the looping banner: frame(0..1)
+import{Stage}from'../app/figure.js';import{A}from'../app/moves.js';const s=new Stage(),x=c.getContext('2d'),ids=['pistol','sboxer','mu','hs','squat','fl','kip','arch'],SEC=6;
+await Promise.all([document.fonts.load('80px BC'),document.fonts.load('20px B')]);
+window.frame=u=>{x.fillStyle='#ffcf0d';x.fillRect(0,0,960,600);x.fillStyle='#141414';x.font='84px BC';x.fillText('Shuffle',30,92);x.font='22px B';x.fillText('A workout app that draws every move for you',300,86);
+ids.forEach((id,i)=>{const a=A[id],t=document.createElement('canvas'),px=30+(i%4)*228,py=124+Math.floor(i/4)*232;s.load(id,a);const n=Math.max(1,Math.round(SEC/a.dur)),d=((u*2-i*.05)%2+2)%2;let w=d<.8?0:d<1?(d-.8)/.2:d<1.8?1:1-(d-1.8)/.2;w=w*w*(3-2*w);s.draw(id,a,u*n*a.dur,t,{w:216,h:220,dpr:1,wipe:w});x.save();x.beginPath();x.roundRect(px,py,216,220,12);x.clip();x.drawImage(t,px,py);x.restore()})};frame(0);document.title='ok'</script>

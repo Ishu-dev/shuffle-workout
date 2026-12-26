@@ -1,0 +1,8 @@
+project_id = "mdcqqhrwdsrrkkvwnwnu"
+
+[auth]
+site_url = "https://session-shuffler.vercel.app"
+minimum_password_length = 10
+
+[auth.email]
+enable_confirmations = false
