@@ -717,6 +717,20 @@ export function sample(a, t) {
   return q;
 }
 
+// The dance count for time t, or '' for moves that have none. The last count stays up until the next one lands.
+export function countAt(a, t) {
+  if (!a.k.some(k => k[2])) return '';
+  const dur = a.k.reduce((s, k) => s + k[0], 0);
+  t = ((t % dur) + dur) % dur;
+  let s = 0, now = a.k.findLast(k => k[2])[2];
+  for (const [d, , n] of a.k) {
+    s += d;
+    if (s > t + 1e-6) break;
+    if (n) now = n;
+  }
+  return now;
+}
+
 /* ---------- props ---------- */
 const tube = (pts, r = .008) => new T.TubeGeometry(new T.CatmullRomCurve3(pts), Math.max(8, pts.length * 2), r, 6);
 function barbell(len = 1.9, pr = .225) {

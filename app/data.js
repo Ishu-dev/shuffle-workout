@@ -104,18 +104,43 @@ combo|play|Build-up boxing combo|Double jab, cross, dip, cross, lead hook. Add o
 foot|play|Boxing footwork|In, out, step to the side. Hands stay up but relaxed. 5 × 2 minutes.|Crossing the feet.|0|x|0
 slip|play|Slip and roll rounds|Head movement only. 5 × 2 minutes.|Closing the eyes or looking down.|0|x|0|||DamCoexxeto|miri_boxing|w2
 flow|play|Rope flow basics|Race and chase, matadors, dragon roll, sneaks. 3 minutes each.|Using the arms. Let the hips lead.|2|x|0|||DZ-NQtcx63S|cw__strength
-dance|play|Shuffle or jumpstyle|Pick one saved tutorial and learn 8 counts.|Skipping the slow practice.|0|x|0`;
+dance|play|Shuffle or jumpstyle|Pick one saved tutorial and learn 8 counts.|Skipping the slow practice.|0|x|0
+stepup|single|Step-up to knee drive|Whole foot on a 30 cm step, stand up through that heel, bring the other knee to hip height and pause. 3 sets of 8 on each leg, resting 90 seconds.|Pushing off the floor with the back foot.|0|r|0
+stepdn|single|Slow step-down|Stand on a low step, take 3 seconds to bend one knee, touch the other heel to the floor, stand back up. 3 sets of 8 on each leg.|The standing knee falling inwards. Keep it over the second toe.|0|r|0
+bulgb|single|Split squat, back foot raised|Back foot on a bench, hands on hips, drop straight down, push through the front heel. 3 sets of 8 to 12 on each leg.|Leaning on the back leg.|0|r|0
+slrdl|hinge|Single-leg deadlift, no weight|Soft knee, push the hips back and let the back leg rise until your body is level, then squeeze the glute to stand. 3 sets of 8 on each leg. Arms hang and carry nothing.|The hip of the lifted leg rolling open.|0|r|0
+dcalf|calves|Heel raise off a step|Ball of one foot on the step edge. Rise for 1 second, pause, take 3 seconds to sink below the step. 3 sets of 8 to 12 on each leg. Fingertips of the left hand on a wall if you wobble.|Bouncing out of the bottom.|0|r|0
+ssol|calves|Bent-knee calf raise, one leg|Keep the knee bent about 30 degrees the whole time and lift the heel high. 3 sets of 10 to 12 on each leg. This is the soleus, the lower calf.|Straightening the knee to get higher.|0|r|0
+dsrun|dshuf|Shuffle: running man|1: front foot lands flat as the other slides back. And: slide the front foot under you and lift the back knee. 2: other side. Count out loud for 2 minutes at the slow speed, then 4 rounds of 1 minute with music.|Hopping up and down. The standing foot slides.|0|x|0|||DVYZx7ACL3L|aylighiya
+dstee|dshuf|Shuffle: T-step|The standing foot swivels toes out, toes in, and carries you sideways. The other knee lifts on 1 and 3 and the toe taps on 2 and 4. Then 5 to 8 the other way. 6 slow rounds, then add music.|Jumping sideways. All the travel comes from the swivel.|0|x|0
+dskick|dshuf|Shuffle: T-step with a kick|The same swivel, with a low kick out to the side on 1, 3, 5 and 7. Learn the plain T-step first. 6 slow rounds, then add music.|Kicking high and losing the swivel.|0|x|0
+da2|dama|Amapiano: side step with a dip|1: step right and sink. 2: bring the left toe in. 3: step left and sink. 4: bring the right toe in. Stay low for 2 minutes at the slow speed, then 4 rounds of 1 minute with music.|Standing tall between steps. The knees stay bent.|0|x|0|||DbLu3oNo1ue|blin.z206
+daknee|dama|Amapiano: side step with a knee lift|1: step right and sink. 2: lift the left knee and curl the chest towards it. 3 and 4: other side. 6 slow rounds, then add music.|Leaning back as the knee comes up.|0|x|0
+dakick|dama|Amapiano: low kick and drop|1: flick the right heel forward, low to the floor. 2: drop back onto both feet. 3 and 4: left. 6 slow rounds, then add music.|Locking the standing knee.|0|x|0
+dhfeet|dhip|Hip hop: heel and toe swivel|1: toes out. 2: heels out, so the feet slide apart. 3: heels back in. 4: toes together. 2 minutes slowly, then 4 rounds of 1 minute with music.|Lifting the feet. One end of each foot always stays down.|0|x|0|||DZxbcjGpF1v|dyd_dance
+dhkick|dhip|Hip hop: kick ball change|1: kick the right foot forward. And: step back onto the ball of that foot. 2: step onto the left. 8 slow rounds, then swap legs.|Putting the whole back foot down on "and".|0|x|0
+dhvine|dhip|Hip hop: grapevine and tap|1: step right. 2: left crosses behind. 3: step right. 4: left taps. 5 to 8 going left. 6 slow rounds, then add a bounce and music.|Turning the hips to the side. Keep facing front.|0|x|0
+djback|djump|Jumpstyle: toe-tap hops|Hop onto one foot and tap the other toe behind you, one tap on every count. 4 rounds of 30 seconds.|Landing with a straight knee.|0|x|0
+djkick|djump|Jumpstyle: kick drill|A small hop on every count. Kick right on 1 and 2, left on 3 and 4. 4 rounds of 30 seconds, resting 30.|Kicking from the knee only. Swing the whole leg.|0|x|0
+djbase|djump|Jumpstyle: basic step in six|1: left toe taps behind. 2: right toe taps behind. 3 and 4: kick right twice. 5: kick left. 6: land on both feet. Walk it slowly, then hop it, 6 rounds.|Rushing. Say all six counts out loud.|0|x|0|||DXLrPcACFSC|philipjumpstyle`;
 export const E={};
 for(const l of RAW.trim().split('\n')){const[id,s,n,how,bad,g,u,q,st,top,post,own,fig]=l.split('|').map(x=>x.trim());E[id]={id,s,n,how,bad,g:+g,u,q:+q,st:+st||0,top:+top||0,post,own,fig:fig||id}}
-export const SL={warm:['Warm-up','wht'],anchor:['Heavy legs','red'],runst:['Runner legs','blk'],spring:['Spring','blue'],chest:['Upper chest','red'],lat:['Lats','red'],delt:['Side delts','red'],push:['Push','red'],pull:['Pull','red'],back:['Back line','red'],legs:['Legs','blk'],skill:['Skill','blue'],core:['Core','blk'],post:['Posture','wht'],run:['Run','blue'],play:['Play','red'],rehab:['Shoulder care','wht'],row:['Easy row','blk'],drill:['Run drills','wht'],rope:['Skipping','red'],trick:['Rope tricks','blue']};
+export const SL={warm:['Warm-up','wht'],anchor:['Heavy legs','red'],runst:['Runner legs','blk'],spring:['Spring','blue'],chest:['Upper chest','red'],lat:['Lats','red'],delt:['Side delts','red'],push:['Push','red'],pull:['Pull','red'],back:['Back line','red'],legs:['Legs','blk'],skill:['Skill','blue'],core:['Core','blk'],post:['Posture','wht'],run:['Run','blue'],play:['Play','red'],rehab:['Shoulder care','wht'],row:['Easy row','blk'],drill:['Run drills','wht'],rope:['Skipping','red'],trick:['Rope tricks','blue'],single:['Single-leg strength','red'],hinge:['Hamstrings and hips','blue'],calves:['Calves','blk'],dshuf:['Shuffle steps','red'],dama:['Amapiano steps','blk'],dhip:['Hip hop steps','blue'],djump:['Jumpstyle steps','red']};
 // type: name, short name, how often it is suggested, blocks
 export const T={
 body:['Bodyweight','Bodyweight',3,[['warm',5],['push',12],['pull',12],['legs',10],['skill',9],['core',8],['post',4]]],
 skip:['Skipping and skills','Skipping',3,[['warm',5],['rope',14],['trick',12],['skill',12],['core',10],['post',5]]],
 legs:['Gym: legs','Gym legs',1,[['warm',5],['anchor',16],['runst',10],['spring',8],['delt',9],['core',6],['post',4]]],
 upper:['Gym: upper body','Gym upper',1,[['warm',5],['chest',13],['lat',13],['delt',10],['skill',10],['post',5]]],
-play:['Run and play','Run',2,[['drill',8],['run',30],['play',15],['post',5]]]};
-export const SHORT={body:['warm','push','pull','core'],skip:['warm','rope','trick'],legs:['warm','anchor','runst'],upper:['warm','chest','lat','delt'],play:['drill','run']};
+play:['Run and play','Run',2,[['drill',8],['run',30],['play',15],['post',5]]],
+rleg:['Runner leg day','Runner legs',1,[['warm',5],['single',12],['single',12],['hinge',10],['calves',12],['spring',5],['post',4]]],
+dance:['Dance steps','Dance',1,[['warm',5],['dshuf',13],['dama',12],['dhip',12],['djump',12],['post',5]]]};
+// moves that also belong to a second group
+export const ALSO={single:['pistol','lunge'],hinge:['sglute','hamb'],calves:['scalf','soleus']};
+// a line under the session, with where the plan comes from
+export const NOTE={rleg:'One leg at a time, and nothing to hold. Do this on a day without hard running. <a href="https://www.instagram.com/p/Dfzo55eq4sP/" target="_blank" rel="noopener">The saved reel</a> does not name its exercises in the caption, so this plan follows <a href="https://e3rehab.com/strength-training-for-runners/" target="_blank" rel="noopener">E3 Rehab</a> (3 sets of 6 to 12 on each leg) and <a href="https://www.running-physio.com/calf3/" target="_blank" rel="noopener">Running Physio</a> (straight-knee and bent-knee calf raises, 3 sets of 10).',
+dance:'Figures play slowly here and show the count. Open one and turn off Slow for full speed. Learn each step without music first. Sources: <a href="https://www.melbourneshuffle.com.au/learn/" target="_blank" rel="noopener">Melbourne Shuffle Guide</a> and <a href="https://www.instructables.com/How-to-jumpstyle/" target="_blank" rel="noopener">the six-count jumpstyle basic</a>. The Amapiano and hip hop steps are simple versions, so watch a dancer for the style.'};
+export const SHORT={body:['warm','push','pull','core'],skip:['warm','rope','trick'],legs:['warm','anchor','runst'],upper:['warm','chest','lat','delt'],play:['drill','run'],rleg:['warm','single','calves'],dance:['warm','dshuf','dhip']};
 export const SORE={delt:'rehab',chest:'rehab',push:'rehab',lat:'row',pull:'back'};
 // ladders: name, [exercise, what counts as passed]
 export const LAD=[['Push',[['pu','25 clean reps'],['dia','15 reps'],['dpu','15 reps'],['arch','6 on each side'],['pse','10 reps']]],
